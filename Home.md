@@ -1,1 +1,2 @@
-Welcome to the pickles wiki!
+
+* [仕様](/PicklesJar/pickles/wiki/INDEX-%7C-PicklesJar-*-Specifications)
