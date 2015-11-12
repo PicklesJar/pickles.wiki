@@ -17,5 +17,5 @@ PicklesJar の中に配置された各プロジェクトは Cucumber により�
 と、ここまでの説明で理解できた方は良いのですが、Cucumber であったり、BDD であったりがよくわからないという人も少なくないと思います。
 そこで、以下に前述の説明を理解してもらうために簡単に捕捉説明をします。
 
-* [BDD とは]()
-* [Cucumber とは]()
+* [BDD とは](/PicklesJar/pickles/wiki/BDD-%7C-Project-Background)
+* [Cucumber とは](/PicklesJar/pickles/wiki/CUCUMBER-%7C-Project-Background)
